@@ -1,1 +1,0 @@
-![e](imagepastis.png "a")
